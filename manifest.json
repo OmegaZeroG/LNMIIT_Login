@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "LNMIIT Internet Auto Login",
+    "version": "1.1",
+    "description": "Automatically logs in and closes LNMIIT captive portal",
+    "permissions": ["tabs"],
+    "content_scripts": [
+        {
+        "matches": ["https://172.22.2.6/*"],
+        "js": ["index.js"]
+        }
+    ],
+    "background": {
+        "service_worker": "background.js"
+    }
+}
